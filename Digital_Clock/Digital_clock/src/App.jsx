@@ -1,5 +1,6 @@
 import React from 'react'
 import {useState, useEffect} from 'react'
+import Header from './Header'
 
 const App = () => {
   const [time,setTime] = useState(new Date());
@@ -17,8 +18,11 @@ const App = () => {
   const ampm=hour>=12?'PM':'AM';
   return (
     <>
+      <Header />  
+      <div className='container'>
       <h1>Digital Clock</h1>
       <p>{hour}:{minute}:{second} {ampm}</p>
+      </div>
     </>
   )
 }
